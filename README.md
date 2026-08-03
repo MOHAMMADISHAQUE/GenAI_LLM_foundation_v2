@@ -1,4 +1,4 @@
-# Phase 1.3 — Messages API Deep Dive
+# Phase2 — Messages API Deep Dive
 
 Building on v1 the three message roles, real multi-turn conversation history, and controlling generation with max_tokens, temperature, and stop sequences.
 
