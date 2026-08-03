@@ -1,6 +1,6 @@
 # Phase 1.3 — Messages API Deep Dive
 
-Building on phase 1.2: the three message roles, real multi-turn conversation history, and controlling generation with max_tokens, temperature, and stop sequences.
+Building on v1 the three message roles, real multi-turn conversation history, and controlling generation with max_tokens, temperature, and stop sequences.
 
 ## What this covers
 - The three roles — `system`, `user`, `assistant` — and why `system` is a separate top-level parameter, not part of `messages`
